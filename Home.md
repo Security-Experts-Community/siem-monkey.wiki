@@ -1,6 +1,4 @@
-# SiemMonkey - плагин к браузеру Google Chrome для упрощения некоторых действий в MP SIEM
-
-## Репозитории проекта
+# Репозитории проекта
 Основной:
 - GitHub: https://github.com/Security-Experts-Community/siem-monkey
 
